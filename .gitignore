@@ -1,0 +1,32 @@
+# Local runtime state, databases, tokens, and generated artifacts (never commit)
+data/
+logs/
+worktrees/
+deliverables/
+*.db
+*.db-wal
+*.db-shm
+*.log
+auth_token.txt
+projects.local.json
+
+# Secrets and TLS certificates
+.env
+.env.*
+certs/
+*.pem
+*.key
+*.pfx
+*.crt
+
+# Python and tooling caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/

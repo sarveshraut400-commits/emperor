@@ -1,0 +1,8 @@
+{
+  "my-project": {
+    "name": "Example Workspace",
+    "path": "C:\\path\\to\\your\\project",
+    "test_command": "py -3.12 -m unittest -q",
+    "default_mode": "read_only"
+  }
+}
